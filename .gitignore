@@ -1,11 +1,15 @@
-# Compiled program
+
+# Compiled files
+*.o
+*.out
 hospital
 hospital.exe
+build/
 
 # Personal and generated data
 data/*.txt
 
-# macOS files
+# macOS
 .DS_Store
 
 # IDE settings
